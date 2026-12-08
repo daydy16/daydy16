@@ -26,14 +26,6 @@
       <sub>Tampermonkey userscript that downloads the single tracks of your purchased custom backing tracks, ready for practice.</sub>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/daydy16/kiosk-plugin-sonnenberg"><img src="https://raw.githubusercontent.com/daydy16/daydy16/main/profile/pin-kiosk-plugin-sonnenberg.svg" alt="kiosk-plugin-sonnenberg" /></a>
-      <br />
-      <sub>Skin and cards for Kiosk Satellite: the native dashboards on my wall tablets and smart displays.</sub>
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
 </table>
 
 ## 💼 At work
@@ -68,6 +60,6 @@ Work projects and my upstream contributions, mostly to Backstage, live on my wor
 
 ## ☕ Support
 
-If something here helped you, I'd be happy if you bought me a coffee.
+Saved you some time and feel like it? I'm always happy about a coffee.
 
 <a href="https://buymeacoffee.com/daydy"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
