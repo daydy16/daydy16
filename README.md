@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3200&pause=900&color=D4A017&center=true&vCenter=true&width=560&lines=Platform+Engineering+%26+Developer+Experience;Home+Assistant+tinkerer;Drummer+building+music+tools" alt="Platform Engineering & Developer Experience · Home Assistant tinkerer · Drummer building music tools" />
-
-<a href="https://buymeacoffee.com/daydy"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=D4A017&center=true&vCenter=true&width=720&lines=Platform+Engineering+%26+Developer+Experience;Home+Assistant+tinkerer;Drummer+building+music+tools" alt="Platform Engineering & Developer Experience · Home Assistant tinkerer · Drummer building music tools" />
 
 </div>
 
@@ -18,19 +16,19 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/daydy16/magic-mirror"><img src="./profile/pin-magic-mirror.svg" alt="magic-mirror" /></a>
+      <a href="https://github.com/daydy16/magic-mirror"><img src="https://raw.githubusercontent.com/daydy16/daydy16/main/profile/pin-magic-mirror.svg" alt="magic-mirror" /></a>
       <br />
       <sub>Touch mirror on a Raspberry Pi 5: native Home Assistant dashboard, live 3D floorplan built on three.js, and a voice satellite in the browser.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/daydy16/karaoke-version-auto-downloader"><img src="./profile/pin-karaoke-version-auto-downloader.svg" alt="karaoke-version-auto-downloader" /></a>
+      <a href="https://github.com/daydy16/karaoke-version-auto-downloader"><img src="https://raw.githubusercontent.com/daydy16/daydy16/main/profile/pin-karaoke-version-auto-downloader.svg" alt="karaoke-version-auto-downloader" /></a>
       <br />
       <sub>Tampermonkey userscript that downloads the single tracks of your purchased custom backing tracks, ready for practice.</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/daydy16/kiosk-plugin-sonnenberg"><img src="./profile/pin-kiosk-plugin-sonnenberg.svg" alt="kiosk-plugin-sonnenberg" /></a>
+      <a href="https://github.com/daydy16/kiosk-plugin-sonnenberg"><img src="https://raw.githubusercontent.com/daydy16/daydy16/main/profile/pin-kiosk-plugin-sonnenberg.svg" alt="kiosk-plugin-sonnenberg" /></a>
       <br />
       <sub>Skin and cards for Kiosk Satellite: the native dashboards on my wall tablets and smart displays.</sub>
     </td>
@@ -57,13 +55,19 @@ Work projects and my upstream contributions, mostly to Backstage, live on my wor
 ## 📊 GitHub stats
 
 <p>
-  <img src="./profile/stats.svg" alt="GitHub stats" height="165" />
-  <img src="./profile/top-langs.svg" alt="Top languages" height="165" />
+  <img src="https://raw.githubusercontent.com/daydy16/daydy16/main/profile/stats.svg" alt="GitHub stats" height="165" />
+  <img src="https://raw.githubusercontent.com/daydy16/daydy16/main/profile/top-langs.svg" alt="Top languages" height="165" />
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-  <img src="./profile/snake.svg" alt="Contribution snake" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/daydy16/daydy16/main/profile/snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/daydy16/daydy16/main/profile/snake.svg" alt="Contribution snake" />
 </picture>
 
 <sub>Cards are generated once a day by a GitHub Action in this repo.</sub>
+
+## ☕ Support
+
+If something here helped you, I'd be happy if you bought me a coffee.
+
+<a href="https://buymeacoffee.com/daydy"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee" /></a>
